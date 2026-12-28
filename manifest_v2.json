@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "io.github.dwvwvvwvwb.velacmd",
+    "restype": "quick_app",
+    "name": "VelaCmd",
+    "description": "在小米手环 9 上输入命令，手机自动执行，结果直接回显。需配合 VelaCmd 安卓手机端与小米运动健康使用：支持普通 sh 命令、Shizuku（ri:）、Termux（tx:）、su 与 MacroDroid 广播（md:）；内置字母/数字/符号三套键盘、快捷命令库（手机与手环双向同步）、历史记录、结果缩放平移与 PIN 锁。",
+    "preview": [
+      "media/preview-1.png",
+      "media/preview-2.png",
+      "media/preview-3.png",
+      "media/preview-4.png"
+    ],
+    "icon": "media/icon-500.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "dwvwvvwvwb",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "GitHub 仓库",
+      "url": "https://github.com/dwvwvvwvwb/velacmd",
+      "icon": "github-logo"
+    },
+    {
+      "title": "安卓配套 app 下载",
+      "url": "https://github.com/dwvwvvwvwb/velacmd/releases/download/v2/VelaCmd.apk",
+      "icon": "android-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "2.1.5",
+      "file_name": "downloads/io.github.dwvwvvwvwb.velacmd.release.2.1.5.rpk",
+      "versionCode": 19
+    }
+  },
+  "ext": {}
+}
